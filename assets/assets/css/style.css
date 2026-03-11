@@ -1,6 +1,36 @@
 /*Reset e Base*/
+:root {
+  --font-heading: "Space Grotesk", sans-serif; /*Apenas copiei*/
+  --font-body: "Source Sans 3", sans-serif; /*Apenas copiei*/
+}
+
 body {
-  box-sizing: border-box; /* Define o modelo de caixa para incluir bordas e preenchimento no tamanho total do elemento */
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+.logo,
+.cta {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+p,
+li,
+a,
+span {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+body {
+  /* box-sizing: border-box; Define o modelo de caixa para incluir bordas e preenchimento no tamanho total do elemento */
   font-family: Arial, sans-serif; /* Define a fonte para o corpo do documento */
   background: #f7f7f7;
   color: #222;
@@ -12,6 +42,9 @@ body {
 
 h1 {
   margin-bottom: 8px;
+  font-style: italic;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 40px;
 }
 
 /* Layout */
@@ -62,7 +95,7 @@ ul {
 }
 
 .descricao {
-  font-style: italic;
+  font-size: 18px;
   margin-top: 10px;
 }
 
@@ -87,7 +120,7 @@ ul {
   text-decoration: none; /* Remove a decoração dos links */
 }
 .itens-navegacao a:hover {
-  color: #0077cc; /* Cor dos links de navegação ao passar o mouse */
+  color: #fa5228; /* Cor dos links de navegação ao passar o mouse */
 }
 
 .sobre-conteudo {
@@ -100,9 +133,9 @@ ul {
 .foto-perfil {
   /* grid-column: 2; Coloca a foto na segunda coluna do grid */
   /* float: right; /* Faz a imagem flutuar à direita do texto */
-  width: 200px; /* Define a largura da imagem */
   max-width: 250px; /* Define a largura máxima da imagem */
-  height: 160px;
+  width: 180px;
+  height: 180px;
   margin-left: 30px; /* Adiciona uma margem à esquerda da imagem para criar espaço entre a imagem e o texto */
   border-radius: 50%; /* Torna a imagem circular */
   object-fit: cover; /* objetc fit faz a imagem preencher o espaço definido sem distorcer */
@@ -110,34 +143,31 @@ ul {
 
 .skills-container {
   display: grid;
-  grid-template-columns: repeat(2, minmax(220px, 1fr)); /* Duas colunas para Soft e Hard Skills */
+  grid-template-columns: repeat(
+    2,
+    minmax(220px, 1fr)
+  ); /* Duas colunas para Soft e Hard Skills */
   gap: 40px; /* Espaçamento entre as colunas de habilidades */
   margin: 60px 0 0 0; /* Adiciona uma margem superior para separar as habilidades do conteúdo anterior */
 }
 
 .skills-bloco {
   background: #fff;
-  border: 1px solid #e5e5e5;
-  border-radius: 8px;
+  border: 1px solid #0000002d;
+  border-radius: 20px;
   padding: 16px;
 }
 
 .skills-title,
 .hard-title {
   margin: 0 0 8px;
-  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 
-.soft-skills {
-  list-style-type: none; /* Define o tipo de marcador para os itens da lista */
-  padding: 10px 0 10px 10px; /* Remove o preenchimento padrão da lista e adiciona um pouco de espaço entre os itens */
-  margin: 10px 0 0; /* Remove a margem padrão da lista */
-}
-
-.hard-skills {
-  list-style-type: none; /* Define o tipo de marcador para os itens da lista */
-  padding: 10px 0 10px 10px; /* Remove o preenchimento padrão da lista e adiciona um pouco de espaço entre os itens */
-  margin: 10px 0 0; /* Remove a margem padrão da lista */
+.skills-bloco ul {
+  list-style: none;
+  padding: 10px 0 10px 10px;
+  margin: 10px 0 0;
 }
 
 @media (max-width: 768px) {
@@ -169,6 +199,3 @@ ul {
 .Language a:hover {
   color: #0077cc;
 }
-
-
-
